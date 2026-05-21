@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>hello log in </title>
+</head>
+{# 小心 vscode 在编辑的文件的位置 #}
+
+<body>
+    <h1>hello log in jhhh</h1> <!-- 并不会被LoginView.as_view()渲染出来 -->
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Log in</button>
+    </form>
+    <p>Don't have an account? <a href="/register/">Register here</a></p>
+</body>
+
+</html>
